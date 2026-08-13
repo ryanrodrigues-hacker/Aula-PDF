@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Material da Aula</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body, html { 
+      width: 100%; 
+      height: 100%; 
+      background-color: #0f172a; 
+      font-family: sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+    .card {
+      background-color: #1e293b;
+      padding: 30px;
+      border-radius: 12px;
+      text-align: center;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+      max-width: 400px;
+      width: 100%;
+    }
+    h1 {
+      color: #38bdf8;
+      font-size: 1.4rem;
+      margin-bottom: 10px;
+    }
+    p {
+      color: #94a3b8;
+      font-size: 0.95rem;
+      margin-bottom: 25px;
+    }
+    .btn {
+      display: block;
+      width: 100%;
+      padding: 16px;
+      background-color: #38bdf8;
+      color: #0f172a;
+      font-weight: bold;
+      font-size: 1.1rem;
+      text-decoration: none;
+      border-radius: 8px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <h1>📚 Aula de Poesia</h1>
+    <p>Clique no botão abaixo para abrir o documento PDF no Google Drive.</p>
+    
+    <!-- AQUI FICA O LINK DO SEU DRIVE -->
+    <a class="btn" href="https://docs.google.com/document/d/1piJq2sdfxe86fFsNhcf4dUNQyClkhLkUd21u-Yslcys/edit?usp=drivesdk" target="_blank">📄 Abrir PDF no Drive</a>
+  </div>
+
+</body>
+</html>
